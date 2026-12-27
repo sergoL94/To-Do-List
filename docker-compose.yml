@@ -1,0 +1,13 @@
+services:
+  db:
+    image: postgres
+    container_name: To-Do-List-DB
+    environment:
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5433:5432"
+    volumes:
+      - to-do-list-data:/var/lib/postgresql
+
+volumes:
+  to-do-list-data:
